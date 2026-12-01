@@ -1,12 +1,34 @@
 {
-  "updated": "30/11/2026 14:49",
-  "sources_used": [],
+  "updated": "01/12/2026 06:22",
+  "sources_used": [
+    "google_trends"
+  ],
   "sources_failed": [
     "ynet_rss",
     "scraping",
-    "google_trends",
     "polymarket",
     "knesset"
   ],
-  "parties": []
+  "parties": [
+    {
+      "name": "ישראל ביתנו",
+      "score": 30.0,
+      "trend": "stable"
+    },
+    {
+      "name": "ש\"ס",
+      "score": 26.3,
+      "trend": "stable"
+    },
+    {
+      "name": "מחנה המדינה",
+      "score": 3.2,
+      "trend": "stable"
+    },
+    {
+      "name": "ליכוד",
+      "score": 2.6,
+      "trend": "stable"
+    }
+  ]
 }
