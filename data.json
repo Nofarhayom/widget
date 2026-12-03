@@ -1,29 +1,12 @@
 {
-  "updated": "02/12/2026 07:29",
-  "sources_used": [
-    "google_trends"
-  ],
+  "updated": "03/12/2026 12:13",
+  "sources_used": [],
   "sources_failed": [
     "ynet_rss",
     "scraping",
+    "google_trends",
     "polymarket",
     "knesset"
   ],
-  "parties": [
-    {
-      "name": "ישראל ביתנו",
-      "score": 30.0,
-      "trend": "stable"
-    },
-    {
-      "name": "ש\"ס",
-      "score": 14.6,
-      "trend": "down"
-    },
-    {
-      "name": "יש עתיד",
-      "score": 13.5,
-      "trend": "stable"
-    }
-  ]
+  "parties": []
 }
