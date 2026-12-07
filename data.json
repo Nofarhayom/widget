@@ -1,5 +1,5 @@
 {
-  "updated": "06/12/2026 22:35",
+  "updated": "07/12/2026 14:35",
   "sources_used": [
     "google_trends"
   ],
@@ -11,14 +11,24 @@
   ],
   "parties": [
     {
-      "name": "יש עתיד",
+      "name": "ליכוד",
       "score": 30.0,
+      "trend": "up"
+    },
+    {
+      "name": "יש עתיד",
+      "score": 14.4,
+      "trend": "down"
+    },
+    {
+      "name": "ישראל ביתנו",
+      "score": 12.0,
       "trend": "stable"
     },
     {
-      "name": "ליכוד",
-      "score": 10.6,
-      "trend": "down"
+      "name": "ש\"ס",
+      "score": 12.0,
+      "trend": "stable"
     }
   ]
 }
