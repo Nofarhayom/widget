@@ -1,5 +1,5 @@
 {
-  "updated": "18/12/2026 01:10",
+  "updated": "18/12/2026 10:16",
   "sources_used": [
     "google_trends"
   ],
@@ -13,7 +13,7 @@
     {
       "name": "ליכוד",
       "score": 30.0,
-      "trend": "up"
+      "trend": "stable"
     }
   ]
 }
