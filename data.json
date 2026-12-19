@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 09:49",
+  "updated": "19/12/2026 15:19",
   "sources_used": [
     "google_trends"
   ],
@@ -11,14 +11,9 @@
   ],
   "parties": [
     {
-      "name": "ליכוד",
-      "score": 30.0,
-      "trend": "stable"
-    },
-    {
       "name": "ש\"ס",
-      "score": 14.8,
-      "trend": "stable"
+      "score": 30.0,
+      "trend": "up"
     }
   ]
 }
