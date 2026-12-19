@@ -1,5 +1,5 @@
 {
-  "updated": "19/12/2026 15:19",
+  "updated": "19/12/2026 19:29",
   "sources_used": [
     "google_trends"
   ],
@@ -13,7 +13,7 @@
     {
       "name": "ש\"ס",
       "score": 30.0,
-      "trend": "up"
+      "trend": "stable"
     }
   ]
 }
