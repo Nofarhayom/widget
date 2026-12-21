@@ -1,19 +1,12 @@
 {
-  "updated": "20/12/2026 19:44",
-  "sources_used": [
-    "google_trends"
-  ],
+  "updated": "21/12/2026 00:53",
+  "sources_used": [],
   "sources_failed": [
     "ynet_rss",
     "scraping",
+    "google_trends",
     "polymarket",
     "knesset"
   ],
-  "parties": [
-    {
-      "name": "ש\"ס",
-      "score": 30.0,
-      "trend": "up"
-    }
-  ]
+  "parties": []
 }
