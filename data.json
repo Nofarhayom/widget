@@ -1,19 +1,12 @@
 {
-  "updated": "29/12/2026 00:24",
-  "sources_used": [
-    "google_trends"
-  ],
+  "updated": "29/12/2026 11:57",
+  "sources_used": [],
   "sources_failed": [
     "ynet_rss",
     "scraping",
+    "google_trends",
     "polymarket",
     "knesset"
   ],
-  "parties": [
-    {
-      "name": "ליכוד",
-      "score": 30.0,
-      "trend": "stable"
-    }
-  ]
+  "parties": []
 }
